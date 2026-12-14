@@ -2,10 +2,14 @@
 
 **PDF tools that run in your browser. Nothing is uploaded.**
 
+<a href="https://pdfmacro.com/film/pdfmacro-story.mp4"><img src="film-poster.jpg" width="640" alt="Watch the 75-second PDFMacro film"></a>
+
 [PDFMacro](https://pdfmacro.com) edits, signs, redacts, converts and automates PDFs on your own
 computer. Open a file and it's read and processed by code in your browser tab: there is no upload
 step and no server that receives your document. The AI features run on a model on your computer, or
-on your own OpenAI, Claude or Gemini key, never on ours.
+on your own OpenAI, Claude or Gemini key, never on ours: connect [Ollama](https://ollama.com) or
+[LM Studio](https://lmstudio.ai) on your computer and ask a document questions without it leaving
+your machine ([how](https://pdfmacro.com/local-ai)).
 
 ### Check it yourself in three minutes
 
