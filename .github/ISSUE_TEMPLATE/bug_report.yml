@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in PDFMacro doesn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. **Please don't attach a real document**, even a redacted one. Describe it instead, or attach a made-up file that shows the same problem.
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool?
+      placeholder: e.g. Redact, Merge, Compress, PDF to Word
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a 12-page scanned PDF
+        2. Choose ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: document
+    attributes:
+      label: About the document
+      description: Page count, roughly how big, scanned or typed, forms, unusual fonts or languages.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and system
+      placeholder: e.g. Chrome 131 on Windows 11, Safari on iPhone 15
+    validations:
+      required: true
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Plan
+      options:
+        - Free account
+        - Pro
+        - Not signed in

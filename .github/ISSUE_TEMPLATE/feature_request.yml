@@ -1,0 +1,19 @@
+name: Feature request
+description: Something you'd like PDFMacro to do
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What are you trying to get done?
+      description: Describe the job, not just the feature. "Send 40 contracts with each client's name on page 1" helps more than "batch editing".
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like PDFMacro to do?
